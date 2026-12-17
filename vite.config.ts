@@ -1,0 +1,9 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+// base './' keeps asset paths relative, so the build works on any
+// GitHub Pages project path (user.github.io/repo/).
+export default defineConfig({
+  base: './',
+  plugins: [react()],
+});
