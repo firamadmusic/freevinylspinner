@@ -191,7 +191,7 @@ export function fileBaseName(
 ): string {
   const speed = `${Math.round(rpm * 100) / 100}rmp`.replace('rmp', 'rpm');
   const shape = format === 'vertical' ? '-vertical' : '';
-  const name = `disc-${speed.replace('.', '-')}-${size}px${shape}`;
+  const name = `FreeVinylSpinner-${speed.replace('.', '-')}-${size}px${shape}`;
   const base = background === null ? `${name}-transparent` : name;
   return `${base}_${exportStamp()}`;
 }

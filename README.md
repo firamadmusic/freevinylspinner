@@ -20,7 +20,7 @@ Live app: https://firamadmusic.github.io/freevinylspinner/
   - **GIF:** silent, one full rotation, about 15 fps, infinite loop.
   - **PNG:** one still frame of the disc at rest, always square.
 - **Preview buttons:** Replace picks a new image. Reset puts the visual options back to their defaults. Speed, audio and export settings do not change.
-- **File names:** `disc-<rpm>rpm-<size>px[-vertical][-transparent]_ddmmyyyy_hhmm.<ext>`.
+- **File names:** `FreeVinylSpinner-<rpm>rpm-<size>px[-vertical][-transparent]_ddmmyyyy_hhmm.<ext>`.
 
 ## Privacy
 
