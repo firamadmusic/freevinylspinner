@@ -106,7 +106,6 @@ body {
   font-size: 16px;
   line-height: 24px;
   font-optical-sizing: auto;
-  -webkit-font-smoothing: antialiased;
   -webkit-user-select: none;
   user-select: none;
 }
